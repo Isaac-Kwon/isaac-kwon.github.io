@@ -274,6 +274,7 @@ plugins:
   - jekyll-feed
   - jekyll-include-cache
   - jekyll-remote-theme
+  - jekyll-redirect-from
 
 # mimic GitHub Pages with --safe
 whitelist:
@@ -351,7 +352,9 @@ defaults:
     values:
       sitemap: false
 
-
+collections:
+  redirects:
+    output: true
 
 # Site-specific: MathJax 3 renders kramdown math ($$...$$ is emitted as \(...\) / \[...\])
 head_scripts:
